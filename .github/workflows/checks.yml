@@ -1,0 +1,33 @@
+# Public repo only: .github/workflows/checks.yml
+# Pin actions/checkout to a full commit SHA before committing (see the runbook).
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      - name: Run every project check
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          found=0
+          for c in projects/*/check; do
+            found=1
+            echo "::group::$c"
+            bash "$c"
+            echo "::endgroup::"
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "No projects/*/check yet; nothing to run."
+          fi
