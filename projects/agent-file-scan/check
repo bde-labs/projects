@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+python3 -B -m unittest discover
+python3 -B -m agent_file_scan.cli samples/clean

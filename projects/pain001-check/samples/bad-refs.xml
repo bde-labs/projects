@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09">
+  <CstmrCdtTrfInitn>
+    <GrpHdr>
+      <MsgId>MSG_€1</MsgId>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>5.00</CtrlSum>
+    </GrpHdr>
+    <PmtInf>
+      <PmtInfId>/PMT</PmtInfId>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>5.00</CtrlSum>
+      <CdtTrfTxInf><PmtId><InstrId>A//B</InstrId><EndToEndId>trail/</EndToEndId></PmtId><Amt><InstdAmt Ccy="EUR">5.00</InstdAmt></Amt><Cdtr><Nm>Sample Payee 1</Nm></Cdtr></CdtTrfTxInf>
+    </PmtInf>
+  </CstmrCdtTrfInitn>
+</Document>

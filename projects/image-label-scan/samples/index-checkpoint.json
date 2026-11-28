@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.index.v1+json",
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+      "size": 300,
+      "annotations": {"org.opencontainers.image.title": "arm64 build"}
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+      "size": 300,
+      "annotations": {"io.podman.annotations.checkpoint.runtime.name": "demo-runtime"}
+    }
+  ]
+}

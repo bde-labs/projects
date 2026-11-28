@@ -1,0 +1,4 @@
+entity,field,period_end,value,available_at
+entity-a,revenue,2026-03-31,100.5,2026-04-20T20:00:00Z
+entity-a,revenue,2026-06-30,120,2026-07-21T20:00:00Z
+entity-b,revenue,2026-03-31,75,2026-04-25T13:30:00+00:00

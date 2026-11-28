@@ -1,0 +1,16 @@
+[
+  {
+    "Id": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+    "Config": {
+      "Labels": {
+        "org.opencontainers.image.title": "demo tool",
+        "io.containers.autoupdate": "registry",
+        "io.containers.autoupdate.authfile": "/root/.docker/config.json",
+        "PODMAN_SYSTEMD_UNIT": "demo.service"
+      }
+    },
+    "Annotations": {
+      "io.podman.annotations.checkpoint.runtime.name": "demo-runtime"
+    }
+  }
+]

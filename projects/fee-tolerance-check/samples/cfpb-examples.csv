@@ -1,0 +1,6 @@
+fee_id,name,kind,paid_to,required,shoppable,on_list,performed,le_amount,cd_amount,revised_amount,revision_reason
+F-01,Sample recording fee,recording_fee,government,Y,N,,Y,400.00,440.00,,
+F-02,Sample survey,loan_cost,third_party,Y,Y,,Y,600.00,660.00,,
+F-03,Sample notary fee,loan_cost,third_party,Y,Y,,Y,,10.00,,
+F-04,Sample origination,loan_cost,creditor,Y,N,,Y,2000.00,2050.00,,
+F-05,Sample lender credit,lender_credit,creditor,N,N,,Y,750.00,500.00,,

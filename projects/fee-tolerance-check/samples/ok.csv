@@ -1,0 +1,8 @@
+fee_id,name,kind,paid_to,required,shoppable,on_list,performed,le_amount,cd_amount,revised_amount,revision_reason
+F-01,Sample recording fee,recording_fee,government,Y,N,,Y,400.00,440.00,,
+F-02,Sample survey,loan_cost,third_party,Y,Y,Y,Y,600.00,660.00,,
+F-03,Sample pest inspection,loan_cost,third_party,Y,Y,Y,N,100.00,0.00,,
+F-04,Sample origination,loan_cost,creditor,Y,N,,Y,2000.00,2000.00,,
+F-05,Sample lender credit,lender_credit,creditor,N,N,,Y,750.00,750.00,,
+F-06,Sample rate lock fee,loan_cost,creditor,Y,N,,Y,500.00,450.00,450.00,rate_lock
+F-07,Sample escrow,escrow,third_party,Y,N,,Y,800.00,950.00,,

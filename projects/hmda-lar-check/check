@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -e
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m hmda_lar_check samples/clean.txt
+set +e
+python3 -B -m hmda_lar_check samples/bad.txt
+rc=$?
+set -e
+if [ "$rc" -ne 1 ]; then
+    exit 1
+fi

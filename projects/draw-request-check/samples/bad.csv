@@ -1,0 +1,12 @@
+line,item,estimate,contract,pct_complete,previous,request,adjusted,draw_number,waived
+1,Drywall,1500.00,1200.00,50,,601.00,,1,
+2,Paint,1000.00,,50,100.00,600.00,700.00,1,
+3,Doors,900.00,,30,,270.00,,2,
+4,Floors,800.00,,80,,640.00,,1,Y
+5,Trim,12x,,10,,10.00,,1,
+6,Cabinets,3000.00,,90,,2000.00,,5,
+36,Totals,6000.00,,,0.00,3000.00,2000.00,,
+
+total_this_draw,4221.00
+holdback,500.00
+net_due,3700.00

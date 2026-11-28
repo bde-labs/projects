@@ -1,0 +1,5 @@
+clip,start,end
+Sample hour mark,00:59:59;29,01:00:00;00
+Sample ten minutes,00:00:00;00,00:10:00;00
+Sample minute,00:00:59;29,00:01:00;02
+Sample hour,00:00:00;00,01:00:00;00

@@ -1,0 +1,12 @@
+#!/bin/bash
+set -e
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m asof_leak_check samples/clean/vintages.csv samples/clean/features.csv
+set +e
+python3 -B -m asof_leak_check samples/lookahead/vintages.csv samples/lookahead/features.csv
+rc=$?
+set -e
+if [ "$rc" -ne 1 ]; then
+    exit 1
+fi

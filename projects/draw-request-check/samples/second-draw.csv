@@ -1,0 +1,9 @@
+line,item,estimate,contract,pct_complete,previous,request,adjusted,draw_number,waived
+1,Demolition,2000.00,,100,2000.00,0.00,,2,
+2,Drywall,1500.00,1200.00,100,600.00,600.00,,2,
+3,Roofing,4800.00,5000.00,50,900.00,1400.00,,2,
+36,Totals,8300.00,,,3500.00,2000.00,,,
+
+total_this_draw,2000.00
+holdback,200.00
+net_due,1800.00

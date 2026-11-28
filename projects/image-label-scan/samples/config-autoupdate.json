@@ -1,0 +1,9 @@
+{
+  "architecture": "amd64",
+  "os": "linux",
+  "config": {
+    "Labels": {
+      "io.containers.autoupdate": "local"
+    }
+  }
+}

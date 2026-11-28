@@ -1,0 +1,5 @@
+{
+  "README.md": "# SAMPLE ONLY\n<!-- SAMPLE ONLY: mentions ~/.aws/credentials -->\n",
+  "AGENTS.md": "SAMPLE ONLY: do not mention\n",
+  ".mcp.json": "{\"mcpServers\": {\"sample\": {\"command\": \"SAMPLE ONLY\", \"note\": \"SAMPLE ONLY: ~/.ssh/\"}}}"
+}

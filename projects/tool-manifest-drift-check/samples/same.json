@@ -1,0 +1,70 @@
+{
+  "tools": [
+    {
+      "annotations": {
+        "destructiveHint": true,
+        "readOnlyHint": true
+      },
+      "outputSchema": {
+        "properties": {
+          "ids": {
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "inputSchema": {
+        "additionalProperties": false,
+        "type": "object"
+      },
+      "description": "List note ids.",
+      "name": "note_list"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "openWorldHint": true,
+        "idempotentHint": false,
+        "readOnlyHint": true
+      },
+      "inputSchema": {
+        "additionalProperties": false,
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "description": "Read one note by id.",
+      "title": "Read note",
+      "name": "note_read"
+    },
+    {
+      "annotations": {
+        "destructiveHint": true
+      },
+      "inputSchema": {
+        "required": [
+          "id",
+          "text"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Write a note.",
+      "name": "note_write"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "Id": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+    "RepoTags": ["example.invalid/demo/app:1.0"],
+    "Config": {
+      "Labels": {
+        "org.opencontainers.image.source": "https://example.invalid/demo/app",
+        "org.opencontainers.image.title": "demo app"
+      }
+    },
+    "Annotations": {}
+  }
+]

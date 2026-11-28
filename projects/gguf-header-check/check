@@ -1,0 +1,10 @@
+#!/bin/bash
+set -e
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m gguf_header_check.cli --hex samples/good.hex
+set +e
+python3 -B -m gguf_header_check.cli --hex samples/bad-offsets.hex
+rc=$?
+set -e
+[ "$rc" -eq 1 ]
