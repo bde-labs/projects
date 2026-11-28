@@ -1,0 +1,13 @@
+fee_id,name,kind,paid_to,required,shoppable,on_list,performed,le_amount,cd_amount,revised_amount,revision_reason
+F-01,Sample fee one,loan_cost,creditor,Y,N,,Y,100.00,100.00,150.00,
+F-02,Sample fee two,loan_cost,broker,Y,N,,Y,100.00,100.00,,consumer_request
+F-03,Sample transfer tax,transfer_tax,government,Y,N,,Y,50.00,50.00,60.00,rate_lock
+F-04,Sample fee four,loan_cost,affiliate,Y,N,,Y,50.00,90.00,80.00,changed_circumstance
+F-05,Sample fee five,loan_cost,creditor,Y,N,,Y,60.00,60.00,70.00,weather
+F-06,Sample escrow,escrow,third_party,Y,N,,Y,500.00,900.00,,
+F-07,Sample optional service,loan_cost,third_party,N,N,,Y,100.00,300.00,,
+F-08,Sample required service,loan_cost,third_party,Y,N,,Y,200.00,200.00,,
+F-09,Sample off-list service,loan_cost,third_party,Y,Y,N,Y,100.00,900.00,,
+F-10,Sample listed service,loan_cost,third_party,Y,Y,Y,Y,100.00,130.00,,
+F-11,Sample unused service,recording_fee,government,Y,N,,N,100.00,0.00,,
+F-12,Sample government fee,loan_cost,government,Y,N,,Y,25.00,25.00,,

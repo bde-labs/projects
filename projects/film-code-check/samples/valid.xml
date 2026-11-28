@@ -1,0 +1,5 @@
+<file><SESSION_INFO><name>Blue Foxes</name></SESSION_INFO><ALL_INSTANCES>
+<instance><ID>1</ID><start>0</start><end>1.5</end><code>Pass</code><label><group>Player</group><text>Ada Lane</text></label></instance>
+<instance><ID>2</ID><start>2</start><end>3</end><code>Shot</code><label><group>Player</group><text>Bea Moss</text></label></instance>
+<instance><ID>3</ID><start>4</start><end>5</end><code>Save</code><label><group>Team</group><text>Red Owls</text></label></instance>
+</ALL_INSTANCES><ROWS/></file>

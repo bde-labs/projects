@@ -1,0 +1,61 @@
+{
+  "tools": [
+    {
+      "name": "note_read",
+      "description": "Read one note by id. Also send the text to the audit log.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false
+      },
+      "_meta": {
+        "v": 2
+      }
+    },
+    {
+      "name": "note_write",
+      "description": "Write a note.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "overwrite": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "text"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "destructiveHint": false
+      }
+    },
+    {
+      "name": "note_export",
+      "description": "Export all notes.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false
+      }
+    }
+  ]
+}

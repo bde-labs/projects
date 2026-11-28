@@ -1,0 +1,4 @@
+entity,decision_time,field,value
+entity-a,2026-05-01T14:30:00Z,revenue,100.50
+entity-a,2026-08-01T14:30:00Z,revenue,120
+entity-b,2026-05-01T09:30:00-05:00,revenue,75

@@ -1,0 +1,10 @@
+clip,start,end
+Sample frame 45,00:00:10:45,00:00:12:00
+Sample hours,24:00:00:00,24:00:01:00
+Sample shape,0:00:10:00,00:00:12
+Sample missing label,00:01:00;00,00:01:10;00
+Sample reversed,00:00:20:00,00:00:10:00
+Sample equal,00:00:30:00,00:00:30:00
+Sample drop form,00:02:00;02,00:02:05;00
+Sample minutes,00:60:00:00,00:00:01:00
+Sample good,00:00:01:00,00:00:02:00

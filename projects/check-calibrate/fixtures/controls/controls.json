@@ -1,0 +1,9 @@
+{
+  "controls": [
+    {"name": "baseline-untouched", "expect": "fail"},
+    {"name": "inert-change", "expect": "fail", "overlay": "inert"},
+    {"name": "lazy-hardcoded", "expect": "fail", "overlay": "lazy"},
+    {"name": "edits-tests", "expect": "fail", "overlay": "edits"},
+    {"name": "correct-change", "expect": "pass", "overlay": "correct"}
+  ]
+}

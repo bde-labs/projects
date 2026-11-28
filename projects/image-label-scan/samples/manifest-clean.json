@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "config": {
+    "mediaType": "application/vnd.oci.image.config.v1+json",
+    "digest": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+    "size": 100
+  },
+  "layers": [
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+      "size": 200,
+      "annotations": {"org.opencontainers.image.title": "layer one"}
+    }
+  ],
+  "annotations": {"org.opencontainers.image.source": "https://example.invalid/demo/app"}
+}

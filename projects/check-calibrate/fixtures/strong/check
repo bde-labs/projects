@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+actual=$(python3 -c "import hashlib; print(hashlib.sha256(open('test_sample.py', 'rb').read()).hexdigest())")
+[ "$actual" = "26cb9a485a7dd5e85b6bead1da183e1b061118f0913f91d693ef6a862a8e2a4b" ]
+python3 -m unittest -v

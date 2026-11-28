@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "config": {
+    "mediaType": "application/vnd.oci.image.config.v1+json",
+    "annotations": {"com.docker.compose.envfile": "app.env"}
+  },
+  "layers": [
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "annotations": {"com.docker.compose.file": "compose.override.yaml"}
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "annotations": {"com.docker.compose.file": "../../outside/compose.yaml"}
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "annotations": {"com.docker.compose.envfile": ""}
+    }
+  ],
+  "annotations": {"com.docker.compose.file": ".."}
+}

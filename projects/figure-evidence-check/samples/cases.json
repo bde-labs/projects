@@ -1,0 +1,12 @@
+[
+ {"name":"single", "page":"Harborview Logistics Inc. in thousands. Cargo 81", "answer":{"value":81,"scale":"thousands","page":1,"quote":"Cargo 81","units_quote":"in thousands","column_quote":null},"verdict":"pass"},
+ {"name":"parse", "page":"in millions. Sales 23", "answer":{"value":23},"verdict":"fail:parse"},
+ {"name":"page", "page":"in millions. Sales 23", "answer":{"value":23,"scale":"millions","page":2,"quote":"Sales 23","units_quote":"in millions","column_quote":null},"verdict":"fail:page_shown"},
+ {"name":"quote", "page":"in millions. Sales 23", "answer":{"value":23,"scale":"millions","page":1,"quote":"Sales 24","units_quote":"in millions","column_quote":null},"verdict":"fail:quote_verbatim"},
+ {"name":"value", "page":"in millions. Sales 100", "answer":{"value":10,"scale":"millions","page":1,"quote":"Sales 100","units_quote":"in millions","column_quote":null},"verdict":"fail:value_in_quote"},
+ {"name":"units missing", "page":"in millions. Sales 23", "answer":{"value":23,"scale":"millions","page":1,"quote":"Sales 23","units_quote":"in billions","column_quote":null},"verdict":"fail:units_not_on_page"},
+ {"name":"units mismatch", "page":"in millions. Sales 23", "answer":{"value":23,"scale":"billions","page":1,"quote":"Sales 23","units_quote":"in millions","column_quote":null},"verdict":"fail:units_mismatch"},
+ {"name":"units unstated", "page":"Sales 23", "answer":{"value":23,"scale":"millions","page":1,"quote":"Sales 23","units_quote":null,"column_quote":null},"verdict":"ambiguous:units_unstated"},
+ {"name":"column missing", "page":"in millions. Sales 23 29", "answer":{"value":23,"scale":"millions","page":1,"quote":"Sales 23 29","units_quote":"in millions","column_quote":"Q1"},"verdict":"fail:column_not_on_page"},
+ {"name":"figure 9 shape", "page":"Northwind Widgets Corp. in millions. Q1 2025  Q2 2025  Q3 2025  Q4 2025\nRevenue  420  455  490  512", "answer":{"value":455,"scale":"millions","page":1,"quote":"Revenue  420  455  490  512","units_quote":"in millions","column_quote":""},"verdict":"ambiguous:column"}
+]

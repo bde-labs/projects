@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m tool_manifest_drift_check samples/pinned.json samples/same.json
+set +e
+python3 -B -m tool_manifest_drift_check samples/pinned.json samples/drift.json
+rc=$?
+set -e
+[ "$rc" -eq 1 ]
